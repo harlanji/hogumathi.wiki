@@ -25,6 +25,8 @@ The project is structured as Python modules (p = preimum / early access):
   * email_facade (p)
   * brands (p)
   * theme_bootstrap5 (p)
+  * instagram_embed_facade
+  * instagram_facade (p)
 
 Each extension can be as simple as a single .py file, and fully expanded is structured as:
 
